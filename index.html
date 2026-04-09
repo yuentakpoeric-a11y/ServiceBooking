@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IELTS Service Booking System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>IELTS Service Booking System</h1>
+
+      <div class="form-card">
+        <h2>Book a Service</h2>
+        <form id="bookingForm">
+          <div class="form-group">
+            <label>Your Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="your@email.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Select Service:</label>
+            <select id="service" name="service" required>
+              <option value="">-- Select a service --</option>
+              <option value="IELTS Reading Practice">
+                IELTS Reading Practice
+              </option>
+              <option value="IELTS Writing Practice">
+                IELTS Writing Practice
+              </option>
+              <option value="IELTS Listening Practice">
+                IELTS Listening Practice
+              </option>
+              <option value="IELTS Speaking Practice">
+                IELTS Speaking Practice
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Select Date:</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+
+          <div class="form-group">
+            <label>Select Time:</label>
+            <select id="timeslot" name="timeslot" required>
+              <option value="">-- Select a time --</option>
+              <option value="9:00 AM">9:00 AM</option>
+              <option value="10:00 AM">10:00 AM</option>
+              <option value="11:00 AM">11:00 AM</option>
+              <option value="1:00 PM">1:00 PM</option>
+              <option value="2:00 PM">2:00 PM</option>
+              <option value="3:00 PM">3:00 PM</option>
+              <option value="4:00 PM">4:00 PM</option>
+            </select>
+          </div>
+
+          <button type="submit">Book Now</button>
+        </form>
+      </div>
+
+      <div class="bookings-card">
+        <h2>Current Bookings</h2>
+        <div id="bookingsList">
+          <div class="empty-message">No bookings yet</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
